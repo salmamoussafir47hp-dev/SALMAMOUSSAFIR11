@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salma Moussafir - Landing Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #002147;
+      color: white;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header h2 {
+      margin: 0.5rem 0 0;
+      font-weight: 400;
+      font-size: 1.2rem;
+    }
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .buttons {
+      margin: 2rem 0;
+    }
+    .buttons a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.8rem 1.5rem;
+      background: #0056b3;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .buttons a:hover {
+      background: #003d80;
+    }
+    footer {
+      background: #eee;
+      padding: 1.5rem 1rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Salma Moussafir</h1>
+    <h2>À la recherche d’une alternance dans un cabinet d’expertise comptable</h2>
+  </header>
+
+  <main>
+    <p>
+      Étudiante en M2 Audit Expertise à Brest Business School (un master validant 4 unités du DSCG,
+      préparant à l’expertise comptable), j’ai acquis des compétences solides en comptabilité, finance
+      et audit. Impliquée, motivée et rigoureuse, dotée d’un excellent sens de l’organisation et d’un fort
+      esprit d’équipe, je suis prête à mettre en œuvre mes compétences et à m’adapter aux exigences du poste.
+    </p>
+
+    <div class="buttons">
+      <a href="cv.pdf" target="_blank">📄 Voir le CV</a>
+      <a href="rythme-alternance.pdf" target="_blank">📄 Voir le rythme d’alternance</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      📧 <a href="mailto:salmamoussafir47@gmail.com">salmamoussafir47@gmail.com</a><br>
+      📱 <a href="tel:+33759402629">07 59 40 26 29</a><br>
+      🔗 <a href="https://www.linkedin.com/in/salma-moussafir-b9172721a" target="_blank">Mon profil LinkedIn</a>
+    </p>
+  </footer>
+</body>
+</html>
